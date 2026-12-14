@@ -1,6 +1,6 @@
 {
   "harness_package": "swebench==4.1.0",
-  "compatibility_status": "Pinned compatibility baseline: swebench==4.1.0. Historical author base/gold checks cover three tasks; full dataset runtime validation is pending.",
+  "compatibility_status": "Official base/gold controls and raw logs verified 45 of 152 Lite tasks across 10 repositories. Nine further tasks have documented exceptions, and 98 await runs.",
   "dataset_format": "Original SWE-bench rows with repo, version, base_commit, test_patch, FAIL_TO_PASS and PASS_TO_PASS.",
   "loader_source": "https://github.com/SWE-bench/SWE-bench/blob/v4.1.0/swebench/harness/utils.py",
   "test_spec_source": "https://github.com/SWE-bench/SWE-bench/blob/v4.1.0/swebench/harness/test_spec/test_spec.py",
@@ -13,7 +13,7 @@
   "limitations": [
     "The previously proposed newer harness revision requires image/eval_script metadata absent from this snapshot; it is not a drop-in replacement.",
     "v4.1.0 is a compatibility baseline. Newer releases include grading fixes; before formal results, audit raw test logs and exit codes and decide how to adopt those fixes.",
-    "Historical author base/gold runs cover django__django-12983, django__django-14017 and sympy__sympy-20322. Intermediate-stage validation is limited to slugify. No generic solver experiment is included."
+    "The validated_tasks index records final-task environment evidence. Intermediate-stage runtime checks are available for slugify. See docs/validation.md for the scope of each batch."
   ],
   "release_checks": [
     "Independent final-spec review",
@@ -34,6 +34,247 @@
     "sympy__sympy-20322": {
       "evidence": "Separate author archive; see docs/validation.md",
       "agent_experiment_run": false
+    },
+    "astropy__astropy-12907": {
+      "evidence": "docs/lite-environment-2026-11-19.json",
+      "agent_experiment_run": false
+    },
+    "django__django-11999": {
+      "evidence": "docs/lite-environment-2026-11-19.json",
+      "agent_experiment_run": false
+    },
+    "pytest-dev__pytest-8365": {
+      "evidence": "docs/lite-environment-2026-11-19.json",
+      "agent_experiment_run": false
+    },
+    "sphinx-doc__sphinx-8282": {
+      "evidence": "docs/lite-environment-2026-11-19.json",
+      "agent_experiment_run": false
+    },
+    "sympy__sympy-12481": {
+      "evidence": "docs/lite-environment-2026-11-19.json",
+      "agent_experiment_run": false
+    },
+    "matplotlib__matplotlib-26020": {
+      "evidence": "docs/lite-environment-2026-11-19-batch2.json",
+      "agent_experiment_run": false
+    },
+    "pydata__xarray-5131": {
+      "evidence": "docs/lite-environment-2026-11-19-batch2.json",
+      "agent_experiment_run": false
+    },
+    "pylint-dev__pylint-5859": {
+      "evidence": "docs/lite-environment-2026-11-19-batch2.json",
+      "agent_experiment_run": false
+    },
+    "scikit-learn__scikit-learn-13779": {
+      "evidence": "docs/lite-environment-2026-11-19-batch2.json",
+      "agent_experiment_run": false
+    },
+    "mwaskom__seaborn-3190": {
+      "evidence": "docs/lite-environment-2026-11-19-batch2.json",
+      "agent_experiment_run": false
+    },
+    "astropy__astropy-14365": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "astropy__astropy-14995": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "django__django-13220": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "django__django-13401": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "django__django-14787": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "django__django-16229": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "matplotlib__matplotlib-22835": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "matplotlib__matplotlib-25433": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "mwaskom__seaborn-3407": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "pylint-dev__pylint-7993": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "pytest-dev__pytest-5692": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "pytest-dev__pytest-7432": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "scikit-learn__scikit-learn-14983": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "scikit-learn__scikit-learn-25500": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "sphinx-doc__sphinx-8435": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "sympy__sympy-15346": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "sympy__sympy-17655": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "sympy__sympy-18189": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false
+    },
+    "astropy__astropy-6938": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false
+    },
+    "django__django-11049": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false
+    },
+    "django__django-13757": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false
+    },
+    "django__django-15061": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false
+    },
+    "matplotlib__matplotlib-25498": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false
+    },
+    "pytest-dev__pytest-8906": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false
+    },
+    "scikit-learn__scikit-learn-25570": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false
+    },
+    "scikit-learn__scikit-learn-25638": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false
+    },
+    "sphinx-doc__sphinx-7975": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false
+    },
+    "sphinx-doc__sphinx-8627": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false
+    },
+    "sympy__sympy-17630": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false
+    },
+    "sympy__sympy-18087": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false
+    },
+    "sympy__sympy-20154": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false
+    },
+    "sympy__sympy-21847": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false
+    }
+  },
+  "runtime_caveats": {
+    "mwaskom__seaborn-2848": {
+      "evidence": "docs/lite-environment-2026-11-19-batch2.json",
+      "status": "named_controls_passed_with_extra_failures",
+      "extra_failures_in_each_control": 22,
+      "agent_experiment_run": false
+    },
+    "django__django-11742": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false,
+      "status": "official_raw_disagreement",
+      "base_official_target_passes": 0,
+      "base_individual_target_passes": 1
+    },
+    "sympy__sympy-13773": {
+      "evidence": "docs/lite-environment-2026-11-19-batch3.json",
+      "agent_experiment_run": false,
+      "status": "named_controls_passed_with_extra_failures",
+      "extra_failures_in_each_control": 12
+    },
+    "django__django-11848": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false,
+      "status": "official_raw_disagreement",
+      "base_official_raw_disagreements": 1,
+      "base_official_target_passes": 0,
+      "base_raw_target_passes": 1,
+      "base_official_regression_passes": 43,
+      "base_raw_regression_passes": 43
+    },
+    "django__django-12908": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false,
+      "status": "official_raw_disagreement",
+      "base_official_raw_disagreements": 2,
+      "base_official_target_passes": 1,
+      "base_raw_target_passes": 1,
+      "base_official_regression_passes": 25,
+      "base_raw_regression_passes": 25,
+      "note": "The official base report reversed the two target statuses. The raw log and individual runs agree on which method passed."
+    },
+    "django__django-14238": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false,
+      "status": "official_raw_disagreement",
+      "base_official_raw_disagreements": 1,
+      "base_official_target_passes": 0,
+      "base_raw_target_passes": 0,
+      "base_official_regression_passes": 38,
+      "base_raw_regression_passes": 39
+    },
+    "matplotlib__matplotlib-25311": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false,
+      "status": "named_controls_passed_with_extra_failures",
+      "extra_failures_base": 1,
+      "extra_failures_gold": 1
+    },
+    "pylint-dev__pylint-7080": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false,
+      "status": "named_controls_passed_with_extra_failures",
+      "extra_failures_base": 2,
+      "extra_failures_gold": 2
+    },
+    "sympy__sympy-18698": {
+      "evidence": "docs/lite-environment-2026-11-20.json",
+      "agent_experiment_run": false,
+      "status": "named_controls_passed_with_extra_failures",
+      "extra_failures_base": 1,
+      "extra_failures_gold": 0
     }
   }
 }
